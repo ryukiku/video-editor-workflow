@@ -1,0 +1,10 @@
+.DS_Store
+.env
+.env.*
+素材/
+書き出し/
+*.prproj
+*.psd
+*.mp4
+*.mov
+*.wav
